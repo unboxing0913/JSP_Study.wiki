@@ -21,7 +21,7 @@ servlet-class : 경로설정
 servlet-mapping
 
 
-ex)<servlet>
+예시)<servlet>
   	<servlet-name>이름같게</servlet-name>      //이름같게설정
   	<servlet-class></servlet-class>                   //경로설정
     </servlet>
