@@ -34,9 +34,9 @@ ex)<servlet>
 
 서버설정 : 톰캣8.5
 
-https://gptjs409.github.io/java/2019/10/23/start-servlet.html (정리블로그)
-https://mycool0905.github.io/web/java/servlet/jsp/2020/07/04/basic-of-servlet.html(정리블로그)
-https://park-story.tistory.com/31?category=806988(정리블로그)
+https://gptjs409.github.io/java/2019/10/23/start-servlet.html  //(참고한 블로그)
+https://mycool0905.github.io/web/java/servlet/jsp/2020/07/04/basic-of-servlet.html //(참고한 블로그)
+https://park-story.tistory.com/31?category=806988 //(참고한 블로그)
 
 서블릿
 서버 쪽에서 실행 클라이언트의 요청에 따라 동적으로
