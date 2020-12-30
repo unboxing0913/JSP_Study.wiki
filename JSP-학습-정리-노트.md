@@ -734,3 +734,6 @@ name 속성에는 <jsp:useBean>태그에서 id와 반드시 일치해야 한다.
 
 ☞<jsp:setProperty>액션 태그도 값을 설정하는 것만 다르고 나머진 동일 
 value로 값을 설정한다
+
+프로젝트 생성시 jdbc연결
+프로젝트 우클릭 -> Properties -> project Facets -> runtimes -> 톰캣체크
